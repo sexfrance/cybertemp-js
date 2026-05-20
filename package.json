@@ -1,0 +1,51 @@
+{
+  "name": "cybertemp",
+  "version": "0.1.0",
+  "description": "Official JavaScript / TypeScript SDK for CyberTemp — disposable email inboxes for testing, automation, OTP flows, and AI agents.",
+  "keywords": [
+    "tempmail",
+    "disposable-email",
+    "otp",
+    "qa",
+    "playwright",
+    "puppeteer",
+    "cybertemp"
+  ],
+  "homepage": "https://cybertemp.xyz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sexfrance/cybertemp-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sexfrance/cybertemp-js/issues"
+  },
+  "license": "MIT",
+  "author": "sexfrance",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0"
+  }
+}
