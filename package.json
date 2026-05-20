@@ -1,5 +1,5 @@
 {
-  "name": "cybertemp",
+  "name": "cybertemp-js",
   "version": "0.1.0",
   "description": "Official JavaScript / TypeScript SDK for CyberTemp — disposable email inboxes for testing, automation, OTP flows, and AI agents.",
   "keywords": [

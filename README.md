@@ -1,7 +1,7 @@
-# cybertemp
+# cybertemp-js
 
-[![npm](https://img.shields.io/npm/v/cybertemp.svg)](https://www.npmjs.com/package/cybertemp)
-[![Types](https://img.shields.io/npm/types/cybertemp.svg)](https://www.npmjs.com/package/cybertemp)
+[![npm](https://img.shields.io/npm/v/cybertemp-js.svg)](https://www.npmjs.com/package/cybertemp-js)
+[![Types](https://img.shields.io/npm/types/cybertemp-js.svg)](https://www.npmjs.com/package/cybertemp-js)
 [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#license)
 
 Official JavaScript / TypeScript SDK for [CyberTemp](https://cybertemp.xyz) — disposable email inboxes for testing, automation, OTP flows, and AI agents.
@@ -16,11 +16,11 @@ Official JavaScript / TypeScript SDK for [CyberTemp](https://cybertemp.xyz) — 
 ## Install
 
 ```bash
-npm install cybertemp
+npm install cybertemp-js
 # or
-pnpm add cybertemp
+pnpm add cybertemp-js
 # or
-yarn add cybertemp
+yarn add cybertemp-js
 ```
 
 You'll need an API key — get one at <https://www.cybertemp.xyz/settings>.
@@ -28,7 +28,7 @@ You'll need an API key — get one at <https://www.cybertemp.xyz/settings>.
 ## Quickstart
 
 ```ts
-import { CybertempClient } from "cybertemp";
+import { CybertempClient } from "cybertemp-js";
 
 const client = new CybertempClient("tk_...");
 
@@ -45,7 +45,7 @@ await client.deleteInbox(inbox.id);
 CommonJS works too:
 
 ```js
-const { CybertempClient } = require("cybertemp");
+const { CybertempClient } = require("cybertemp-js");
 const client = new CybertempClient("tk_...");
 ```
 
@@ -80,7 +80,7 @@ import {
   UpgradeRequiredError,
   RateLimitError,
   APIError,
-} from "cybertemp";
+} from "cybertemp-js";
 
 try {
   const otp = await client.waitForOTP(inbox.id);
@@ -113,7 +113,7 @@ try {
 - Website: <https://www.cybertemp.xyz>
 - Get an API key: <https://www.cybertemp.xyz/settings>
 - API docs: <https://www.cybertemp.xyz/api-docs>
-- npm: <https://www.npmjs.com/package/cybertemp>
+- npm: <https://www.npmjs.com/package/cybertemp-js>
 
 ## License
 
